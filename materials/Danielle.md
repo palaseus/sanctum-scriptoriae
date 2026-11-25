@@ -4,7 +4,7 @@ My father spoke once about seeing your matter on the pavement in the street
 right before his stomach emptied north as if he'd had too much to eat.
 
 From time to time my mom would cry and looking back, I know the reason
-the way those memomries came and went through her mind like the seasons.
+the way those memories came and went through her mind like the seasons.
 To lose a child is to lose two lives and this secret couldn't hide
 as I go through the same again and history repeats before my eyes.
 
