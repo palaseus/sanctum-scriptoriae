@@ -1,6 +1,6 @@
 Always interrogating... the who, and what, and when, but specifically the why 
 ever since I learned at such an early age what it truly means to die.
-My father spoke once about seeing her matter on the pavement in the street
+My father spoke once about seeing your matter on the pavement in the street
 right before his stomach emptied north as if he'd had too much to eat.
 
 From time to time my mom would cry and looking back, I know the reason
