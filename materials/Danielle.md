@@ -11,7 +11,7 @@ as I go through the same again and history repeats before my eyes.
 I glance into the mirror and see, clearer, my brother as I shave my face
 then I check under my eyelids for mileage and find no saving grace.
 I've walked this road so long without realizing this similar path
-but the moment that I saw it I shivered now I can't help but laugh.
+but the moment that I saw it, I shivered, now I can't help but laugh.
 
 Sometimes I think that what I need is a friend, when perhaps I need my sister
 but my arrival was late, and I am one of two that missed her.
